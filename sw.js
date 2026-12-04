@@ -1,9 +1,9 @@
 // EduSphere Service Worker - Offline Presentation Cache
-const CACHE_NAME = 'edusphere-cache-v2.6';
+const CACHE_NAME = 'edusphere-cache-v2.16';
 const PRECACHE_ASSETS = [
     './',
     './index.html',
-    './slides-data.js',
+    './slides-data.js?v=2.16',
     './studio.html',
     './about.html',
     './LICENSE',

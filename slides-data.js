@@ -549,7 +549,7 @@ const academicResources = [
         "title": "Part 2: Speaker Transitions, Remarks & Closing Anthem",
         "subtitle": "Class Presentations & Ceremonial Conclusion",
         "bullets": [
-          "Class Speaker Introductions: Seamless handoffs ensuring each student speaker feels valued and welcomed.",
+          "Class Speaker Introductions: Structured handoffs so each student speaker feels valued and welcomed.",
           "Teacher & Guest Address: Inviting Aswathy Ma'am for feedback and school leadership for the ceremonial message.",
           "Crowd Management Cues: 'Students are requested to be silent, settle down quickly, and rise for the school anthem.'",
           "Prize Ceremony & Vote of Thanks: Formal recognition of academic and athletic student achievements."
@@ -820,7 +820,7 @@ const academicResources = [
     "category": "Computer Science",
     "type": "PPTX",
     "slidesCount": "14 Slides",
-    "fileSize": "Cloud Shared",
+    "fileSize": "Built-in Deck",
     "academicLevel": "Senior Secondary / Undergraduate",
     "author": "Arjun Menon (Grade 12)",
     "date": "2026",
@@ -832,9 +832,9 @@ const academicResources = [
       "Quantum logic gates: Hadamard, Pauli-X, and CNOT entanglement",
       "Shor's and Grover's algorithms: Complexity advantages vs classical computing"
     ],
-    "fileUrl": "https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/view?usp=sharing",
-    "previewUrl": "https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/preview",
-    "embedUrl": "https://drive.google.com/file/d/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/preview",
+    "fileUrl": "#",
+    "previewUrl": "",
+    "embedUrl": "",
     "tags": [
       "quantum",
       "algorithms",
